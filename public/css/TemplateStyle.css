@@ -1,0 +1,20 @@
+body{
+    cursor: auto;/*sæt hvilken musepil der skal bruges overalt på siden (body).*/
+    /*her kan du sætte alt, men hvis du laver klasser (se nedenfor) så 
+    skal du så enten overskrive dem eller lade dem være egne klasser.*/
+}
+/*her er en klasse; det ses på punktummet før template-body-2{...*/
+.template-body-2{
+    
+    top:200px;
+
+}.template-button{
+    /*denne knap er lilla, gemmer overflow, og er kun 30px. prøv at sætte
+    en af knapperne i Template.html til denne og se om teksten kan være der...*/
+    position:relative;
+    background-color: blueviolet;
+    overflow:hidden;
+    width:30px;
+    height:30px;
+    
+}
