@@ -1,7 +1,7 @@
 # myWebsite
 Remote website hosting through rp @home
 
-https:Noahchristensen.dk
+www.dahlchristensen.dk
 
 # For me and my friends.
 If you want to have a subpage on my website, feel free to make it and make a PR. :)
